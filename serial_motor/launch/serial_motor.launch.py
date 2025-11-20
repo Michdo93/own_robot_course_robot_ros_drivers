@@ -27,7 +27,7 @@ def launch_setup(context, *args, **kwargs):
     # Define a ROS 2 Node for the motor driver with parameters such as the serial port and baud rate.
     driver_node = Node(
         package="serial_motor",
-        executable="motor_driver",
+        executable="serial_motor_driver",
         name="serial_motor_driver",
         namespace=robot_name,
         parameters=[
